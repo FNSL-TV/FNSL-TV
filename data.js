@@ -377,31 +377,38 @@ const FNSL_CONFIG = {
   // type: "final" | "live" | "upcoming" | "note"
   // =========================================================
   tickerItems: [
-    { type: "note", text: "FNSL M27-S3 Week 8 — Watch live on FNSL.TV" },
+    { type: "note", text: "FNSL M27-S3 Week 9 — Watch live on FNSL.TV" },
     { type: "note", text: "AFC leader: Tennessee Titans (8-0)" },
-    { type: "note", text: "NFC leader: Minnesota Vikings (6-0)" },
-    { type: "final", text: "WK7 Giants 20 @ Commanders 6" },
-    { type: "final", text: "WK7 Saints 12 @ Panthers 19" },
-    { type: "final", text: "WK7 Ravens 36 @ Raiders 43" },
-    { type: "final", text: "WK7 Rams 28 @ Seahawks 48" },
-    { type: "final", text: "WK7 Vikings 41 @ Lions 30" },
-    { type: "final", text: "WK7 Cowboys 27 @ Steelers 28" },
-    { type: "final", text: "WK7 49ers 21 @ Cardinals 20" },
-    { type: "final", text: "WK7 Bengals 13 @ Broncos 59" },
-    { type: "final", text: "WK7 Bills 36 @ Jets 27" },
-    { type: "final", text: "WK7 Patriots 38 @ Browns 21" },
-    { type: "final", text: "WK7 Falcons 10 @ Chargers 3" },
-    { type: "final", text: "WK7 Jaguars 14 @ Texans 35" },
-    { type: "final", text: "WK7 Chiefs 38 @ Titans 39" },
-    { type: "upcoming", text: "WK8 Falcons @ Saints" },
-    { type: "upcoming", text: "WK8 Jaguars @ Bengals" },
-    { type: "upcoming", text: "WK8 Rams @ Cowboys" },
-    { type: "upcoming", text: "WK8 Eagles @ Giants" },
-    { type: "upcoming", text: "WK8 Packers @ Colts" },
-    { type: "upcoming", text: "WK8 Seahawks @ Dolphins" },
-    { type: "upcoming", text: "WK8 Commanders @ Vikings" },
-    { type: "upcoming", text: "WK8 Lions @ 49ers" },
-    { type: "upcoming", text: "WK8 Browns @ Steelers" },
+    { type: "note", text: "NFC leader: Minnesota Vikings (7-0)" },
+    { type: "final", text: "WK8 Falcons 21 @ Saints 24" },
+    { type: "final", text: "WK8 Jets 18 @ Cardinals 17" },
+    { type: "final", text: "WK8 Panthers 41 @ Broncos 31" },
+    { type: "final", text: "WK8 Raiders 7 @ Buccaneers 37" },
+    { type: "final", text: "WK8 Jaguars 13 @ Bengals 24" },
+    { type: "final", text: "WK8 Texans 22 @ Titans 42" },
+    { type: "final", text: "WK8 Eagles 22 @ Giants 24" },
+    { type: "final", text: "WK8 Bears 38 @ Bills 33" },
+    { type: "final", text: "WK8 Commanders 14 @ Vikings 21" },
+    { type: "final", text: "WK8 Chiefs 17 @ Chargers 14" },
+    { type: "final", text: "WK8 Rams 31 @ Cowboys 41" },
+    { type: "final", text: "WK8 Packers 38 @ Colts 20" },
+    { type: "final", text: "WK8 Seahawks 18 @ Dolphins 20" },
+    { type: "final", text: "WK8 Lions 50 @ 49ers 21" },
+    { type: "final", text: "WK8 Browns 16 @ Steelers 28" },
+    { type: "upcoming", text: "WK9 Bears @ Titans" },
+    { type: "upcoming", text: "WK9 Raiders @ Chiefs" },
+    { type: "upcoming", text: "WK9 Lions @ Colts" },
+    { type: "upcoming", text: "WK9 Giants @ Packers" },
+    { type: "upcoming", text: "WK9 Buccaneers @ 49ers" },
+    { type: "upcoming", text: "WK9 Vikings @ Patriots" },
+    { type: "upcoming", text: "WK9 Chargers @ Texans" },
+    { type: "upcoming", text: "WK9 Seahawks @ Eagles" },
+    { type: "upcoming", text: "WK9 Ravens @ Bengals" },
+    { type: "upcoming", text: "WK9 Steelers @ Jets" },
+    { type: "upcoming", text: "WK9 Saints @ Rams" },
+    { type: "upcoming", text: "WK9 Cowboys @ Commanders" },
+    { type: "upcoming", text: "WK9 Falcons @ Browns" },
+    { type: "upcoming", text: "WK9 Dolphins @ Bills" },
     { type: "note", text: "Defending champ: Atlanta Falcons · BWO" }
   ],
 
@@ -412,11 +419,11 @@ const FNSL_CONFIG = {
     {
       title: "PASSING YARDS",
       leaders: [
-        { rank: 1, name: "Patrick Mahomes", team: "KC", stat: "2290 YDS · 18 TD" },
-        { rank: 2, name: "Jalen Milroe", team: "SEA", stat: "2097 YDS · 21 TD" },
-        { rank: 3, name: "John Elway", team: "DEN", stat: "2054 YDS · 19 TD" },
-        { rank: 4, name: "Jaxson Dart", team: "NYG", stat: "1992 YDS · 14 TD" },
-        { rank: 5, name: "Nick Curtis", team: "CIN", stat: "1966 YDS · 16 TD" }
+        { rank: 1, name: "Jalen Milroe", team: "SEA", stat: "2409 YDS · 23 TD" },
+        { rank: 2, name: "Patrick Mahomes", team: "KC", stat: "2290 YDS · 18 TD" },
+        { rank: 3, name: "Nick Curtis", team: "CIN", stat: "2217 YDS · 18 TD" },
+        { rank: 4, name: "Dak Prescott", team: "DAL", stat: "2210 YDS · 22 TD" },
+        { rank: 5, name: "Matthew Stafford", team: "LAR", stat: "2183 YDS · 18 TD" }
       ]
     },
     {
@@ -425,18 +432,18 @@ const FNSL_CONFIG = {
         { rank: 1, name: "Chris Johnson", team: "TEN", stat: "1635 YDS · 19 TD" },
         { rank: 2, name: "Jeremiyah Love", team: "AZ", stat: "1060 YDS · 7 TD" },
         { rank: 3, name: "Trey Benson", team: "DEN", stat: "954 YDS · 11 TD" },
-        { rank: 4, name: "Adrian Peterson", team: "MIN", stat: "870 YDS · 12 TD" },
+        { rank: 4, name: "Adrian Peterson", team: "MIN", stat: "924 YDS · 12 TD" },
         { rank: 5, name: "Kenneth Walker", team: "KC", stat: "774 YDS · 8 TD" }
       ]
     },
     {
       title: "RECEIVING YARDS",
       leaders: [
-        { rank: 1, name: "Eddie Kennison", team: "KC", stat: "798 YDS · 5 TD" },
-        { rank: 2, name: "Percy Harvin", team: "SEA", stat: "712 YDS · 7 TD" },
-        { rank: 3, name: "Nico Collins", team: "HOU", stat: "646 YDS · 4 TD" },
-        { rank: 4, name: "George Pickens", team: "DAL", stat: "641 YDS · 6 TD" },
-        { rank: 5, name: "Jaxon Smith-Njigba", team: "SEA", stat: "633 YDS · 3 TD" }
+        { rank: 1, name: "Rashee Rice", team: "LAR", stat: "802 YDS · 10 TD" },
+        { rank: 2, name: "Eddie Kennison", team: "KC", stat: "798 YDS · 5 TD" },
+        { rank: 3, name: "Jaxon Smith-Njigba", team: "SEA", stat: "787 YDS · 4 TD" },
+        { rank: 4, name: "Percy Harvin", team: "SEA", stat: "771 YDS · 8 TD" },
+        { rank: 5, name: "Puka Nacua", team: "LAR", stat: "714 YDS · 5 TD" }
       ]
     },
     {
@@ -444,9 +451,9 @@ const FNSL_CONFIG = {
       leaders: [
         { rank: 1, name: "Antonio Gates", team: "LAC", stat: "537 YDS · 8 TD" },
         { rank: 2, name: "Trey McBride", team: "AZ", stat: "470 YDS · 2 TD" },
-        { rank: 3, name: "Rashawn Williams", team: "NE", stat: "388 YDS · 3 TD" },
-        { rank: 4, name: "Harold Fannin Jr", team: "CLE", stat: "379 YDS · 1 TD" },
-        { rank: 5, name: "Theo Johnson", team: "NYG", stat: "365 YDS · 3 TD" }
+        { rank: 3, name: "Harold Fannin Jr", team: "CLE", stat: "463 YDS · 1 TD" },
+        { rank: 4, name: "Eric Mitchell", team: "CIN", stat: "401 YDS · 2 TD" },
+        { rank: 5, name: "Rashawn Williams", team: "NE", stat: "388 YDS · 3 TD" }
       ]
     },
     {
@@ -454,9 +461,9 @@ const FNSL_CONFIG = {
       leaders: [
         { rank: 1, name: "Calijah Kancey", team: "TB", stat: "11 SACKS" },
         { rank: 2, name: "Nik Bonitto", team: "DEN", stat: "9.5 SACKS" },
-        { rank: 3, name: "Jeffery Simmons", team: "TEN", stat: "9 SACKS" },
-        { rank: 4, name: "Byron Young", team: "LAR", stat: "8.5 SACKS" },
-        { rank: 5, name: "Maxx Crosby", team: "LV", stat: "8.5 SACKS" }
+        { rank: 3, name: "Jared Verse", team: "CLE", stat: "9 SACKS" },
+        { rank: 4, name: "Jeffery Simmons", team: "TEN", stat: "9 SACKS" },
+        { rank: 5, name: "Byron Young", team: "LAR", stat: "8.5 SACKS" }
       ]
     },
     {
@@ -472,11 +479,11 @@ const FNSL_CONFIG = {
     {
       title: "TACKLES",
       leaders: [
-        { rank: 1, name: "Foyesade Oluokun", team: "JAX", stat: "51 TKL" },
+        { rank: 1, name: "Foyesade Oluokun", team: "JAX", stat: "55 TKL" },
         { rank: 2, name: "Trenton Simpson", team: "NE", stat: "50 TKL" },
-        { rank: 3, name: "Mack Wilson Sr", team: "AZ", stat: "43 TKL" },
-        { rank: 4, name: "Leo Chenal", team: "WAS", stat: "41 TKL" },
-        { rank: 5, name: "Sonny Styles", team: "WAS", stat: "40 TKL" }
+        { rank: 3, name: "Lorenzo Styles Jr.", team: "NO", stat: "48 TKL" },
+        { rank: 4, name: "Leo Chenal", team: "WAS", stat: "47 TKL" },
+        { rank: 5, name: "Carlos Callahan", team: "NO", stat: "45 TKL" }
       ]
     },
     {
@@ -485,8 +492,8 @@ const FNSL_CONFIG = {
         { rank: 1, name: "Andres Borregales", team: "NE", stat: "14/14 FG" },
         { rank: 2, name: "D.J. O'Brien", team: "TB", stat: "11/14 FG" },
         { rank: 3, name: "Joshua Karty", team: "CHI", stat: "11/13 FG" },
-        { rank: 4, name: "Ryan Fitzgerald", team: "CAR", stat: "11/12 FG" },
-        { rank: 5, name: "Wil Lutz", team: "DEN", stat: "10/12 FG" }
+        { rank: 4, name: "Ben Tolbert", team: "DET", stat: "11/12 FG" },
+        { rank: 5, name: "Ryan Fitzgerald", team: "CAR", stat: "11/12 FG" }
       ]
     }
   ],
@@ -584,8 +591,8 @@ const FNSL_CONFIG = {
       teams: [
         { rank: 1, team: "New England Patriots", record: "5-2", owner: "primetimefs2" },
         { rank: 2, team: "Buffalo Bills", record: "5-3", owner: "LordWill76358" },
-        { rank: 3, team: "New York Jets", record: "4-4", owner: "YoungMosesTV" },
-        { rank: 4, team: "Miami Dolphins", record: "3-3", owner: "Coolcam 1324" },
+        { rank: 3, team: "Miami Dolphins", record: "4-3", owner: "Coolcam 1324" },
+        { rank: 4, team: "New York Jets", record: "4-4", owner: "YoungMosesTV" },
       ]
     },
     {
@@ -593,10 +600,10 @@ const FNSL_CONFIG = {
       name: "AFC North",
       conference: "AFC",
       teams: [
-        { rank: 1, team: "Cleveland Browns", record: "4-3", owner: "MotorsportkingF" },
-        { rank: 2, team: "Baltimore Ravens", record: "4-3", owner: "firemadman" },
-        { rank: 3, team: "Pittsburgh Steelers", record: "2-4", owner: "almoneydmg" },
-        { rank: 4, team: "Cincinnati Bengals", record: "1-6", owner: "CoconutHawk" },
+        { rank: 1, team: "Baltimore Ravens", record: "4-3", owner: "firemadman" },
+        { rank: 2, team: "Cleveland Browns", record: "4-4", owner: "MotorsportkingF" },
+        { rank: 3, team: "Pittsburgh Steelers", record: "3-4", owner: "almoneydmg" },
+        { rank: 4, team: "Cincinnati Bengals", record: "2-6", owner: "CoconutHawk" },
       ]
     },
     {
@@ -606,8 +613,8 @@ const FNSL_CONFIG = {
       teams: [
         { rank: 1, team: "Tennessee Titans", record: "8-0", owner: "TheCoachoCinco" },
         { rank: 2, team: "Houston Texans", record: "4-3", owner: "HighlyAnti" },
-        { rank: 3, team: "Indianapolis Colts", record: "0-6", owner: "" },
-        { rank: 4, team: "Jacksonville Jaguars", record: "0-7", owner: "" },
+        { rank: 3, team: "Indianapolis Colts", record: "0-7", owner: "" },
+        { rank: 4, team: "Jacksonville Jaguars", record: "0-8", owner: "" },
       ]
     },
     {
@@ -626,10 +633,10 @@ const FNSL_CONFIG = {
       name: "NFC East",
       conference: "NFC",
       teams: [
-        { rank: 1, team: "New York Giants", record: "4-2-1", owner: "Mr smokie11" },
-        { rank: 2, team: "Philadelphia Eagles", record: "2-3-1", owner: "stu07172008" },
-        { rank: 3, team: "Washington Commanders", record: "2-5", owner: "" },
-        { rank: 4, team: "Dallas Cowboys", record: "2-5", owner: "columbuskid614" },
+        { rank: 1, team: "New York Giants", record: "5-2-1", owner: "Mr smokie11" },
+        { rank: 2, team: "Dallas Cowboys", record: "3-5", owner: "columbuskid614" },
+        { rank: 3, team: "Philadelphia Eagles", record: "2-4-1", owner: "stu07172008" },
+        { rank: 4, team: "Washington Commanders", record: "2-6", owner: "" },
       ]
     },
     {
@@ -637,10 +644,10 @@ const FNSL_CONFIG = {
       name: "NFC North",
       conference: "NFC",
       teams: [
-        { rank: 1, team: "Minnesota Vikings", record: "6-0", owner: "HOT ROD MD 55" },
-        { rank: 2, team: "Green Bay Packers", record: "5-1", owner: "BK_SubjectZero" },
+        { rank: 1, team: "Minnesota Vikings", record: "7-0", owner: "HOT ROD MD 55" },
+        { rank: 2, team: "Green Bay Packers", record: "6-1", owner: "BK_SubjectZero" },
         { rank: 3, team: "Chicago Bears", record: "5-2", owner: "Chopworld_" },
-        { rank: 4, team: "Detroit Lions", record: "2-5", owner: "BryceLovesJesus" },
+        { rank: 4, team: "Detroit Lions", record: "3-5", owner: "BryceLovesJesus" },
       ]
     },
     {
@@ -649,9 +656,9 @@ const FNSL_CONFIG = {
       conference: "NFC",
       teams: [
         { rank: 1, team: "Tampa Bay Buccaneers", record: "5-2", owner: "PSB Beans66" },
-        { rank: 2, team: "Atlanta Falcons", record: "4-3", owner: "IamBwo4life" },
+        { rank: 2, team: "Atlanta Falcons", record: "4-4", owner: "IamBwo4life" },
         { rank: 3, team: "Carolina Panthers", record: "4-4", owner: "CountrySwag77" },
-        { rank: 4, team: "New Orleans Saints", record: "2-5", owner: "amazingcar678" },
+        { rank: 4, team: "New Orleans Saints", record: "3-5", owner: "amazingcar678" },
       ]
     },
     {
@@ -660,9 +667,9 @@ const FNSL_CONFIG = {
       conference: "NFC",
       teams: [
         { rank: 1, team: "Arizona Cardinals", record: "5-3", owner: "B dog 5123" },
-        { rank: 2, team: "San Francisco 49ers", record: "3-4", owner: "Jay Sixz" },
-        { rank: 3, team: "Seattle Seahawks", record: "2-5", owner: "" },
-        { rank: 4, team: "Los Angeles Rams", record: "1-5", owner: "" },
+        { rank: 2, team: "San Francisco 49ers", record: "3-5", owner: "Jay Sixz" },
+        { rank: 3, team: "Seattle Seahawks", record: "2-6", owner: "" },
+        { rank: 4, team: "Los Angeles Rams", record: "1-6", owner: "" },
       ]
     }
   ],
@@ -677,34 +684,34 @@ const FNSL_CONFIG = {
       { team: "Buffalo Bills", record: "5-3", owner: "LordWill76358" },
       { team: "Los Angeles Chargers", record: "5-3", owner: "PSB Rhyno" },
       { team: "Denver Broncos", record: "5-3", owner: "vurmiciousknid" },
-      { team: "Cleveland Browns", record: "4-3", owner: "MotorsportkingF" },
-      { team: "Houston Texans", record: "4-3", owner: "HighlyAnti" },
       { team: "Baltimore Ravens", record: "4-3", owner: "firemadman" },
+      { team: "Houston Texans", record: "4-3", owner: "HighlyAnti" },
+      { team: "Miami Dolphins", record: "4-3", owner: "Coolcam 1324" },
       { team: "New York Jets", record: "4-4", owner: "YoungMosesTV" },
-      { team: "Miami Dolphins", record: "3-3", owner: "Coolcam 1324" },
-      { team: "Pittsburgh Steelers", record: "2-4", owner: "almoneydmg" },
+      { team: "Cleveland Browns", record: "4-4", owner: "MotorsportkingF" },
+      { team: "Pittsburgh Steelers", record: "3-4", owner: "almoneydmg" },
+      { team: "Cincinnati Bengals", record: "2-6", owner: "CoconutHawk" },
       { team: "Las Vegas Raiders", record: "2-6", owner: "Du5t1n812" },
-      { team: "Cincinnati Bengals", record: "1-6", owner: "CoconutHawk" },
-      { team: "Indianapolis Colts", record: "0-6", owner: "" },
-      { team: "Jacksonville Jaguars", record: "0-7", owner: "" }
+      { team: "Indianapolis Colts", record: "0-7", owner: "" },
+      { team: "Jacksonville Jaguars", record: "0-8", owner: "" }
     ],
     nfc: [
-      { team: "Minnesota Vikings", record: "6-0", owner: "HOT ROD MD 55" },
-      { team: "Green Bay Packers", record: "5-1", owner: "BK_SubjectZero" },
+      { team: "Minnesota Vikings", record: "7-0", owner: "HOT ROD MD 55" },
+      { team: "Green Bay Packers", record: "6-1", owner: "BK_SubjectZero" },
       { team: "Tampa Bay Buccaneers", record: "5-2", owner: "PSB Beans66" },
       { team: "Chicago Bears", record: "5-2", owner: "Chopworld_" },
+      { team: "New York Giants", record: "5-2-1", owner: "Mr smokie11" },
       { team: "Arizona Cardinals", record: "5-3", owner: "B dog 5123" },
-      { team: "New York Giants", record: "4-2-1", owner: "Mr smokie11" },
-      { team: "Atlanta Falcons", record: "4-3", owner: "IamBwo4life" },
+      { team: "Atlanta Falcons", record: "4-4", owner: "IamBwo4life" },
       { team: "Carolina Panthers", record: "4-4", owner: "CountrySwag77" },
-      { team: "San Francisco 49ers", record: "3-4", owner: "Jay Sixz" },
-      { team: "Philadelphia Eagles", record: "2-3-1", owner: "stu07172008" },
-      { team: "New Orleans Saints", record: "2-5", owner: "amazingcar678" },
-      { team: "Washington Commanders", record: "2-5", owner: "" },
-      { team: "Detroit Lions", record: "2-5", owner: "BryceLovesJesus" },
-      { team: "Seattle Seahawks", record: "2-5", owner: "" },
-      { team: "Dallas Cowboys", record: "2-5", owner: "columbuskid614" },
-      { team: "Los Angeles Rams", record: "1-5", owner: "" }
+      { team: "New Orleans Saints", record: "3-5", owner: "amazingcar678" },
+      { team: "Detroit Lions", record: "3-5", owner: "BryceLovesJesus" },
+      { team: "Dallas Cowboys", record: "3-5", owner: "columbuskid614" },
+      { team: "San Francisco 49ers", record: "3-5", owner: "Jay Sixz" },
+      { team: "Philadelphia Eagles", record: "2-4-1", owner: "stu07172008" },
+      { team: "Seattle Seahawks", record: "2-6", owner: "" },
+      { team: "Washington Commanders", record: "2-6", owner: "" },
+      { team: "Los Angeles Rams", record: "1-6", owner: "" }
     ]
   }
 };

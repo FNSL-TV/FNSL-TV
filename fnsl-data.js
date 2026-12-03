@@ -378,7 +378,7 @@ const FNSL_CONFIG = {
   // =========================================================
   tickerItems: [
     { type: "note", text: "FNSL M27-S3 Week 9 — Watch live on FNSL.TV" },
-    { type: "note", text: "AFC leader: Tennessee Titans (8-0)" },
+    { type: "note", text: "AFC leader: Tennessee Titans (9-0)" },
     { type: "note", text: "NFC leader: Minnesota Vikings (7-0)" },
     { type: "final", text: "WK8 Falcons 21 @ Saints 24" },
     { type: "final", text: "WK8 Jets 18 @ Cardinals 17" },
@@ -397,16 +397,15 @@ const FNSL_CONFIG = {
     { type: "final", text: "WK8 Rams 31 @ Cowboys 41" },
     { type: "upcoming", text: "WK9 Ravens @ Bengals" },
     { type: "upcoming", text: "WK9 Giants @ Packers" },
-    { type: "upcoming", text: "WK9 Falcons @ Browns" },
     { type: "upcoming", text: "WK9 Chargers @ Texans" },
     { type: "upcoming", text: "WK9 Lions @ Colts" },
     { type: "upcoming", text: "WK9 Buccaneers @ 49ers" },
     { type: "upcoming", text: "WK9 Seahawks @ Eagles" },
-    { type: "upcoming", text: "WK9 Bears @ Titans" },
     { type: "upcoming", text: "WK9 Vikings @ Patriots" },
     { type: "upcoming", text: "WK9 Saints @ Rams" },
     { type: "upcoming", text: "WK9 Cowboys @ Commanders" },
     { type: "upcoming", text: "WK9 Raiders @ Chiefs" },
+    { type: "upcoming", text: "WK9 Falcons @ Browns" },
     { type: "upcoming", text: "WK9 Dolphins @ Bills" },
     { type: "note", text: "Defending champ: Atlanta Falcons · BWO" }
   ],
@@ -428,7 +427,7 @@ const FNSL_CONFIG = {
     {
       title: "RUSHING YARDS",
       leaders: [
-        { rank: 1, name: "Chris Johnson", team: "TEN", stat: "1635 YDS · 19 TD" },
+        { rank: 1, name: "Chris Johnson", team: "TEN", stat: "1786 YDS · 21 TD" },
         { rank: 2, name: "Jeremiyah Love", team: "AZ", stat: "1060 YDS · 7 TD" },
         { rank: 3, name: "Trey Benson", team: "DEN", stat: "954 YDS · 11 TD" },
         { rank: 4, name: "Adrian Peterson", team: "MIN", stat: "924 YDS · 12 TD" },
@@ -459,9 +458,9 @@ const FNSL_CONFIG = {
       title: "SACKS",
       leaders: [
         { rank: 1, name: "Calijah Kancey", team: "TB", stat: "11 SACKS" },
-        { rank: 2, name: "Nik Bonitto", team: "DEN", stat: "9.5 SACKS" },
-        { rank: 3, name: "Jared Verse", team: "CLE", stat: "9 SACKS" },
-        { rank: 4, name: "Jeffery Simmons", team: "TEN", stat: "9 SACKS" },
+        { rank: 2, name: "Jeffery Simmons", team: "TEN", stat: "10 SACKS" },
+        { rank: 3, name: "Nik Bonitto", team: "DEN", stat: "9.5 SACKS" },
+        { rank: 4, name: "Jared Verse", team: "CLE", stat: "9 SACKS" },
         { rank: 5, name: "Byron Young", team: "LAR", stat: "8.5 SACKS" }
       ]
     },
@@ -471,8 +470,8 @@ const FNSL_CONFIG = {
         { rank: 1, name: "Bryce Brackens", team: "LAC", stat: "6 INT" },
         { rank: 2, name: "Derek Stingley Jr", team: "HOU", stat: "6 INT" },
         { rank: 3, name: "Champ Bailey", team: "DEN", stat: "5 INT" },
-        { rank: 4, name: "Carlton Davis III", team: "NE", stat: "4 INT" },
-        { rank: 5, name: "Cooper DeJean", team: "PHI", stat: "4 INT" }
+        { rank: 4, name: "Dillon Jefferson", team: "TEN", stat: "5 INT" },
+        { rank: 5, name: "Carlton Davis III", team: "NE", stat: "4 INT" }
       ]
     },
     {
@@ -610,7 +609,7 @@ const FNSL_CONFIG = {
       name: "AFC South",
       conference: "AFC",
       teams: [
-        { rank: 1, team: "Tennessee Titans", record: "8-0", owner: "TheCoachoCinco" },
+        { rank: 1, team: "Tennessee Titans", record: "9-0", owner: "TheCoachoCinco" },
         { rank: 2, team: "Houston Texans", record: "4-3", owner: "HighlyAnti" },
         { rank: 3, team: "Indianapolis Colts", record: "0-7", owner: "" },
         { rank: 4, team: "Jacksonville Jaguars", record: "0-8", owner: "" },
@@ -645,7 +644,7 @@ const FNSL_CONFIG = {
       teams: [
         { rank: 1, team: "Minnesota Vikings", record: "7-0", owner: "HOT ROD MD 55" },
         { rank: 2, team: "Green Bay Packers", record: "6-1", owner: "BK_SubjectZero" },
-        { rank: 3, team: "Chicago Bears", record: "5-2", owner: "Chopworld_" },
+        { rank: 3, team: "Chicago Bears", record: "5-3", owner: "Chopworld_" },
         { rank: 4, team: "Detroit Lions", record: "3-5", owner: "BryceLovesJesus" },
       ]
     },
@@ -677,7 +676,7 @@ const FNSL_CONFIG = {
   // =========================================================
   standings: {
     afc: [
-      { team: "Tennessee Titans", record: "8-0", owner: "TheCoachoCinco" },
+      { team: "Tennessee Titans", record: "9-0", owner: "TheCoachoCinco" },
       { team: "Kansas City Chiefs", record: "6-2", owner: "TR904" },
       { team: "New England Patriots", record: "5-2", owner: "primetimefs2" },
       { team: "Buffalo Bills", record: "5-3", owner: "LordWill76358" },
@@ -698,9 +697,9 @@ const FNSL_CONFIG = {
       { team: "Minnesota Vikings", record: "7-0", owner: "HOT ROD MD 55" },
       { team: "Green Bay Packers", record: "6-1", owner: "BK_SubjectZero" },
       { team: "Tampa Bay Buccaneers", record: "5-2", owner: "PSB Beans66" },
-      { team: "Chicago Bears", record: "5-2", owner: "Chopworld_" },
       { team: "New York Giants", record: "5-2-1", owner: "Mr smokie11" },
       { team: "Arizona Cardinals", record: "5-3", owner: "B dog 5123" },
+      { team: "Chicago Bears", record: "5-3", owner: "Chopworld_" },
       { team: "Atlanta Falcons", record: "4-4", owner: "IamBwo4life" },
       { team: "Carolina Panthers", record: "4-4", owner: "CountrySwag77" },
       { team: "New Orleans Saints", record: "3-5", owner: "amazingcar678" },

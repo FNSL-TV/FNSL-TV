@@ -386,27 +386,26 @@ const FNSL_CONFIG = {
     { type: "final", text: "WK8 Raiders 7 @ Buccaneers 37" },
     { type: "final", text: "WK8 Jaguars 13 @ Bengals 24" },
     { type: "final", text: "WK8 Texans 22 @ Titans 42" },
+    { type: "final", text: "WK8 Seahawks 18 @ Dolphins 20" },
     { type: "final", text: "WK8 Eagles 22 @ Giants 24" },
     { type: "final", text: "WK8 Bears 38 @ Bills 33" },
     { type: "final", text: "WK8 Commanders 14 @ Vikings 21" },
     { type: "final", text: "WK8 Chiefs 17 @ Chargers 14" },
     { type: "final", text: "WK8 Packers 38 @ Colts 20" },
-    { type: "final", text: "WK8 Seahawks 18 @ Dolphins 20" },
     { type: "final", text: "WK8 Lions 50 @ 49ers 21" },
     { type: "final", text: "WK8 Browns 16 @ Steelers 28" },
     { type: "final", text: "WK8 Rams 31 @ Cowboys 41" },
     { type: "upcoming", text: "WK9 Ravens @ Bengals" },
-    { type: "upcoming", text: "WK9 Giants @ Packers" },
-    { type: "upcoming", text: "WK9 Chargers @ Texans" },
     { type: "upcoming", text: "WK9 Lions @ Colts" },
     { type: "upcoming", text: "WK9 Buccaneers @ 49ers" },
-    { type: "upcoming", text: "WK9 Seahawks @ Eagles" },
-    { type: "upcoming", text: "WK9 Vikings @ Patriots" },
     { type: "upcoming", text: "WK9 Saints @ Rams" },
     { type: "upcoming", text: "WK9 Cowboys @ Commanders" },
-    { type: "upcoming", text: "WK9 Raiders @ Chiefs" },
-    { type: "upcoming", text: "WK9 Falcons @ Browns" },
+    { type: "upcoming", text: "WK9 Seahawks @ Eagles" },
     { type: "upcoming", text: "WK9 Dolphins @ Bills" },
+    { type: "upcoming", text: "WK9 Raiders @ Chiefs" },
+    { type: "upcoming", text: "WK9 Giants @ Packers" },
+    { type: "upcoming", text: "WK9 Falcons @ Browns" },
+    { type: "upcoming", text: "WK9 Vikings @ Patriots" },
     { type: "note", text: "Defending champ: Atlanta Falcons · BWO" }
   ],
 
@@ -447,7 +446,7 @@ const FNSL_CONFIG = {
     {
       title: "TE RECEIVING",
       leaders: [
-        { rank: 1, name: "Antonio Gates", team: "LAC", stat: "537 YDS · 8 TD" },
+        { rank: 1, name: "Antonio Gates", team: "LAC", stat: "573 YDS · 9 TD" },
         { rank: 2, name: "Trey McBride", team: "AZ", stat: "470 YDS · 2 TD" },
         { rank: 3, name: "Harold Fannin Jr", team: "CLE", stat: "463 YDS · 1 TD" },
         { rank: 4, name: "Eric Mitchell", team: "CIN", stat: "401 YDS · 2 TD" },
@@ -467,7 +466,7 @@ const FNSL_CONFIG = {
     {
       title: "INTERCEPTIONS",
       leaders: [
-        { rank: 1, name: "Bryce Brackens", team: "LAC", stat: "6 INT" },
+        { rank: 1, name: "Bryce Brackens", team: "LAC", stat: "7 INT" },
         { rank: 2, name: "Derek Stingley Jr", team: "HOU", stat: "6 INT" },
         { rank: 3, name: "Champ Bailey", team: "DEN", stat: "5 INT" },
         { rank: 4, name: "Dillon Jefferson", team: "TEN", stat: "5 INT" },
@@ -610,7 +609,7 @@ const FNSL_CONFIG = {
       conference: "AFC",
       teams: [
         { rank: 1, team: "Tennessee Titans", record: "9-0", owner: "TheCoachoCinco" },
-        { rank: 2, team: "Houston Texans", record: "4-3", owner: "HighlyAnti" },
+        { rank: 2, team: "Houston Texans", record: "4-4", owner: "HighlyAnti" },
         { rank: 3, team: "Indianapolis Colts", record: "0-7", owner: "" },
         { rank: 4, team: "Jacksonville Jaguars", record: "0-8", owner: "" },
       ]
@@ -621,7 +620,7 @@ const FNSL_CONFIG = {
       conference: "AFC",
       teams: [
         { rank: 1, team: "Kansas City Chiefs", record: "6-2", owner: "TR904" },
-        { rank: 2, team: "Los Angeles Chargers", record: "5-3", owner: "PSB Rhyno" },
+        { rank: 2, team: "Los Angeles Chargers", record: "6-3", owner: "PSB Rhyno" },
         { rank: 3, team: "Denver Broncos", record: "5-3", owner: "vurmiciousknid" },
         { rank: 4, team: "Las Vegas Raiders", record: "2-6", owner: "Du5t1n812" },
       ]
@@ -678,15 +677,15 @@ const FNSL_CONFIG = {
     afc: [
       { team: "Tennessee Titans", record: "9-0", owner: "TheCoachoCinco" },
       { team: "Kansas City Chiefs", record: "6-2", owner: "TR904" },
+      { team: "Los Angeles Chargers", record: "6-3", owner: "PSB Rhyno" },
       { team: "New England Patriots", record: "5-2", owner: "primetimefs2" },
       { team: "Buffalo Bills", record: "5-3", owner: "LordWill76358" },
-      { team: "Los Angeles Chargers", record: "5-3", owner: "PSB Rhyno" },
       { team: "Denver Broncos", record: "5-3", owner: "vurmiciousknid" },
       { team: "New York Jets", record: "5-4", owner: "YoungMosesTV" },
       { team: "Baltimore Ravens", record: "4-3", owner: "firemadman" },
-      { team: "Houston Texans", record: "4-3", owner: "HighlyAnti" },
       { team: "Miami Dolphins", record: "4-3", owner: "Coolcam 1324" },
       { team: "Cleveland Browns", record: "4-4", owner: "MotorsportkingF" },
+      { team: "Houston Texans", record: "4-4", owner: "HighlyAnti" },
       { team: "Pittsburgh Steelers", record: "3-5", owner: "almoneydmg" },
       { team: "Cincinnati Bengals", record: "2-6", owner: "CoconutHawk" },
       { team: "Las Vegas Raiders", record: "2-6", owner: "Du5t1n812" },

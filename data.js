@@ -394,10 +394,10 @@ const FNSL_CONFIG = {
     { type: "final", text: "WK9 Dolphins 23 @ Bills 17" },
     { type: "final", text: "WK9 Bears 36 @ Titans 48" },
     { type: "final", text: "WK9 Vikings 35 @ Patriots 29" },
+    { type: "upcoming", text: "WK10 Lions @ Dolphins" },
     { type: "upcoming", text: "WK10 Ravens @ Bills" },
     { type: "upcoming", text: "WK10 Falcons @ 49ers" },
     { type: "upcoming", text: "WK10 Buccaneers @ Chiefs" },
-    { type: "upcoming", text: "WK10 Jets @ Patriots" },
     { type: "upcoming", text: "WK10 Panthers @ Packers" },
     { type: "upcoming", text: "WK10 Vikings @ Texans" },
     { type: "upcoming", text: "WK10 Raiders @ Colts" },
@@ -405,7 +405,6 @@ const FNSL_CONFIG = {
     { type: "upcoming", text: "WK10 Cardinals @ Rams" },
     { type: "upcoming", text: "WK10 Eagles @ Commanders" },
     { type: "upcoming", text: "WK10 Chargers @ Broncos" },
-    { type: "upcoming", text: "WK10 Lions @ Dolphins" },
     { type: "note", text: "Defending champ: Atlanta Falcons · BWO" }
   ],
 
@@ -478,15 +477,15 @@ const FNSL_CONFIG = {
       leaders: [
         { rank: 1, name: "Foyesade Oluokun", team: "JAX", stat: "56 TKL" },
         { rank: 2, name: "Sonny Styles", team: "WAS", stat: "54 TKL" },
-        { rank: 3, name: "Leo Chenal", team: "WAS", stat: "53 TKL" },
-        { rank: 4, name: "Lorenzo Styles Jr.", team: "NO", stat: "53 TKL" },
-        { rank: 5, name: "Trenton Simpson", team: "NE", stat: "53 TKL" }
+        { rank: 3, name: "Trenton Simpson", team: "NE", stat: "54 TKL" },
+        { rank: 4, name: "Leo Chenal", team: "WAS", stat: "53 TKL" },
+        { rank: 5, name: "Lorenzo Styles Jr.", team: "NO", stat: "53 TKL" }
       ]
     },
     {
       title: "KICKING",
       leaders: [
-        { rank: 1, name: "Andres Borregales", team: "NE", stat: "14/14 FG" },
+        { rank: 1, name: "Andres Borregales", team: "NE", stat: "16/16 FG" },
         { rank: 2, name: "D.J. O'Brien", team: "TB", stat: "13/16 FG" },
         { rank: 3, name: "Ben Tolbert", team: "DET", stat: "13/15 FG" },
         { rank: 4, name: "Brandon Aubrey", team: "DAL", stat: "13/13 FG" },
@@ -586,10 +585,10 @@ const FNSL_CONFIG = {
       name: "AFC East",
       conference: "AFC",
       teams: [
-        { rank: 1, team: "Miami Dolphins", record: "5-3", owner: "Coolcam 1324" },
-        { rank: 2, team: "New England Patriots", record: "5-3", owner: "primetimefs2" },
-        { rank: 3, team: "New York Jets", record: "5-4", owner: "YoungMosesTV" },
-        { rank: 4, team: "Buffalo Bills", record: "5-4", owner: "LordWill76358" },
+        { rank: 1, team: "New York Jets", record: "6-4", owner: "YoungMosesTV" },
+        { rank: 2, team: "Miami Dolphins", record: "5-3", owner: "Coolcam 1324" },
+        { rank: 3, team: "Buffalo Bills", record: "5-4", owner: "LordWill76358" },
+        { rank: 4, team: "New England Patriots", record: "5-4", owner: "primetimefs2" },
       ]
     },
     {
@@ -678,13 +677,13 @@ const FNSL_CONFIG = {
       { team: "Tennessee Titans", record: "10-0", owner: "TheCoachoCinco" },
       { team: "Kansas City Chiefs", record: "7-2", owner: "TR904" },
       { team: "Los Angeles Chargers", record: "6-3", owner: "PSB Rhyno" },
+      { team: "New York Jets", record: "6-4", owner: "YoungMosesTV" },
       { team: "Baltimore Ravens", record: "5-3", owner: "firemadman" },
       { team: "Miami Dolphins", record: "5-3", owner: "Coolcam 1324" },
-      { team: "New England Patriots", record: "5-3", owner: "primetimefs2" },
       { team: "Denver Broncos", record: "5-3", owner: "vurmiciousknid" },
       { team: "Cleveland Browns", record: "5-4", owner: "MotorsportkingF" },
-      { team: "New York Jets", record: "5-4", owner: "YoungMosesTV" },
       { team: "Buffalo Bills", record: "5-4", owner: "LordWill76358" },
+      { team: "New England Patriots", record: "5-4", owner: "primetimefs2" },
       { team: "Houston Texans", record: "4-4", owner: "HighlyAnti" },
       { team: "Pittsburgh Steelers", record: "3-5", owner: "almoneydmg" },
       { team: "Cincinnati Bengals", record: "2-7", owner: "CoconutHawk" },

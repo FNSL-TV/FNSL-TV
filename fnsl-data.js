@@ -385,28 +385,27 @@ const FNSL_CONFIG = {
     { type: "final", text: "WK9 Buccaneers 20 @ 49ers 17" },
     { type: "final", text: "WK9 Giants 27 @ Packers 30" },
     { type: "final", text: "WK9 Seahawks 34 @ Eagles 37" },
-    { type: "final", text: "WK9 Saints 24 @ Rams 20" },
-    { type: "final", text: "WK9 Falcons 7 @ Browns 38" },
-    { type: "final", text: "WK9 Dolphins 23 @ Bills 17" },
     { type: "final", text: "WK9 Ravens 31 @ Bengals 10" },
     { type: "final", text: "WK9 Steelers 14 @ Jets 20" },
     { type: "final", text: "WK9 Lions 27 @ Colts 17" },
     { type: "final", text: "WK9 Cowboys 36 @ Commanders 17" },
+    { type: "final", text: "WK9 Saints 24 @ Rams 20" },
+    { type: "final", text: "WK9 Falcons 7 @ Browns 38" },
+    { type: "final", text: "WK9 Dolphins 23 @ Bills 17" },
     { type: "final", text: "WK9 Bears 36 @ Titans 48" },
     { type: "final", text: "WK9 Vikings 35 @ Patriots 29" },
-    { type: "upcoming", text: "WK10 Bears @ Giants" },
-    { type: "upcoming", text: "WK10 Buccaneers @ Chiefs" },
-    { type: "upcoming", text: "WK10 Lions @ Dolphins" },
-    { type: "upcoming", text: "WK10 Jets @ Patriots" },
-    { type: "upcoming", text: "WK10 Eagles @ Commanders" },
     { type: "upcoming", text: "WK10 Ravens @ Bills" },
-    { type: "upcoming", text: "WK10 Panthers @ Packers" },
     { type: "upcoming", text: "WK10 Falcons @ 49ers" },
-    { type: "upcoming", text: "WK10 Cardinals @ Rams" },
-    { type: "upcoming", text: "WK10 Chargers @ Broncos" },
-    { type: "upcoming", text: "WK10 Raiders @ Colts" },
+    { type: "upcoming", text: "WK10 Buccaneers @ Chiefs" },
+    { type: "upcoming", text: "WK10 Jets @ Patriots" },
+    { type: "upcoming", text: "WK10 Panthers @ Packers" },
     { type: "upcoming", text: "WK10 Vikings @ Texans" },
+    { type: "upcoming", text: "WK10 Raiders @ Colts" },
     { type: "upcoming", text: "WK10 Bengals @ Steelers" },
+    { type: "upcoming", text: "WK10 Cardinals @ Rams" },
+    { type: "upcoming", text: "WK10 Eagles @ Commanders" },
+    { type: "upcoming", text: "WK10 Chargers @ Broncos" },
+    { type: "upcoming", text: "WK10 Lions @ Dolphins" },
     { type: "note", text: "Defending champ: Atlanta Falcons · BWO" }
   ],
 
@@ -418,10 +417,10 @@ const FNSL_CONFIG = {
       title: "PASSING YARDS",
       leaders: [
         { rank: 1, name: "Jalen Milroe", team: "SEA", stat: "2759 YDS · 27 TD" },
-        { rank: 2, name: "Patrick Mahomes", team: "KC", stat: "2531 YDS · 22 TD" },
-        { rank: 3, name: "Dak Prescott", team: "DAL", stat: "2481 YDS · 23 TD" },
-        { rank: 4, name: "Matthew Stafford", team: "LAR", stat: "2416 YDS · 20 TD" },
-        { rank: 5, name: "Nick Curtis", team: "CIN", stat: "2399 YDS · 19 TD" }
+        { rank: 2, name: "Jaxson Dart", team: "NYG", stat: "2617 YDS · 18 TD" },
+        { rank: 3, name: "Patrick Mahomes", team: "KC", stat: "2531 YDS · 22 TD" },
+        { rank: 4, name: "Dak Prescott", team: "DAL", stat: "2481 YDS · 23 TD" },
+        { rank: 5, name: "Matthew Stafford", team: "LAR", stat: "2416 YDS · 20 TD" }
       ]
     },
     {
@@ -447,11 +446,11 @@ const FNSL_CONFIG = {
     {
       title: "TE RECEIVING",
       leaders: [
-        { rank: 1, name: "Antonio Gates", team: "LAC", stat: "573 YDS · 9 TD" },
-        { rank: 2, name: "Harold Fannin Jr", team: "CLE", stat: "491 YDS · 2 TD" },
-        { rank: 3, name: "Eric Mitchell", team: "CIN", stat: "479 YDS · 2 TD" },
-        { rank: 4, name: "Trey McBride", team: "AZ", stat: "470 YDS · 2 TD" },
-        { rank: 5, name: "Theo Johnson", team: "NYG", stat: "464 YDS · 3 TD" }
+        { rank: 1, name: "Theo Johnson", team: "NYG", stat: "609 YDS · 3 TD" },
+        { rank: 2, name: "Antonio Gates", team: "LAC", stat: "573 YDS · 9 TD" },
+        { rank: 3, name: "Harold Fannin Jr", team: "CLE", stat: "491 YDS · 2 TD" },
+        { rank: 4, name: "Eric Mitchell", team: "CIN", stat: "479 YDS · 2 TD" },
+        { rank: 5, name: "Trey McBride", team: "AZ", stat: "470 YDS · 2 TD" }
       ]
     },
     {
@@ -631,7 +630,7 @@ const FNSL_CONFIG = {
       name: "NFC East",
       conference: "NFC",
       teams: [
-        { rank: 1, team: "New York Giants", record: "5-3-1", owner: "Mr smokie11" },
+        { rank: 1, team: "New York Giants", record: "5-4-1", owner: "Mr smokie11" },
         { rank: 2, team: "Dallas Cowboys", record: "4-5", owner: "columbuskid614" },
         { rank: 3, team: "Philadelphia Eagles", record: "3-4-1", owner: "stu07172008" },
         { rank: 4, team: "Washington Commanders", record: "2-7", owner: "" },
@@ -644,7 +643,7 @@ const FNSL_CONFIG = {
       teams: [
         { rank: 1, team: "Minnesota Vikings", record: "8-0", owner: "HOT ROD MD 55" },
         { rank: 2, team: "Green Bay Packers", record: "7-1", owner: "BK_SubjectZero" },
-        { rank: 3, team: "Chicago Bears", record: "5-3", owner: "Chopworld_" },
+        { rank: 3, team: "Chicago Bears", record: "6-3", owner: "Chopworld_" },
         { rank: 4, team: "Detroit Lions", record: "4-5", owner: "BryceLovesJesus" },
       ]
     },
@@ -697,9 +696,9 @@ const FNSL_CONFIG = {
       { team: "Minnesota Vikings", record: "8-0", owner: "HOT ROD MD 55" },
       { team: "Green Bay Packers", record: "7-1", owner: "BK_SubjectZero" },
       { team: "Tampa Bay Buccaneers", record: "6-2", owner: "PSB Beans66" },
-      { team: "Chicago Bears", record: "5-3", owner: "Chopworld_" },
+      { team: "Chicago Bears", record: "6-3", owner: "Chopworld_" },
       { team: "Arizona Cardinals", record: "5-3", owner: "B dog 5123" },
-      { team: "New York Giants", record: "5-3-1", owner: "Mr smokie11" },
+      { team: "New York Giants", record: "5-4-1", owner: "Mr smokie11" },
       { team: "Carolina Panthers", record: "4-4", owner: "CountrySwag77" },
       { team: "Atlanta Falcons", record: "4-5", owner: "IamBwo4life" },
       { team: "New Orleans Saints", record: "4-5", owner: "amazingcar678" },

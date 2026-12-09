@@ -408,7 +408,6 @@ const FNSL_CONFIG = {
     { type: "upcoming", text: "WK12 Saints @ Cardinals" },
     { type: "upcoming", text: "WK12 Chiefs @ Panthers" },
     { type: "upcoming", text: "WK12 Titans @ Lions" },
-    { type: "upcoming", text: "WK12 49ers @ Jets" },
     { type: "note", text: "Defending champ: Atlanta Falcons · BWO" }
   ],
 
@@ -589,7 +588,7 @@ const FNSL_CONFIG = {
       name: "AFC East",
       conference: "AFC",
       teams: [
-        { rank: 1, team: "New York Jets", record: "7-4", owner: "YoungMosesTV" },
+        { rank: 1, team: "New York Jets", record: "8-4", owner: "YoungMosesTV" },
         { rank: 2, team: "Buffalo Bills", record: "7-4", owner: "LordWill76358" },
         { rank: 3, team: "Miami Dolphins", record: "6-4", owner: "Coolcam 1324" },
         { rank: 4, team: "New England Patriots", record: "6-4", owner: "primetimefs2" },
@@ -667,7 +666,7 @@ const FNSL_CONFIG = {
       conference: "NFC",
       teams: [
         { rank: 1, team: "Arizona Cardinals", record: "7-3", owner: "B dog 5123" },
-        { rank: 2, team: "San Francisco 49ers", record: "3-8", owner: "Jay Sixz" },
+        { rank: 2, team: "San Francisco 49ers", record: "3-9", owner: "Jay Sixz" },
         { rank: 3, team: "Seattle Seahawks", record: "2-8", owner: "ShadowMonark10" },
         { rank: 4, team: "Los Angeles Rams", record: "1-9", owner: "" },
       ]
@@ -680,9 +679,9 @@ const FNSL_CONFIG = {
     afc: [
       { team: "Tennessee Titans", record: "10-0", owner: "TheCoachoCinco" },
       { team: "Kansas City Chiefs", record: "8-3", owner: "TR904" },
+      { team: "New York Jets", record: "8-4", owner: "YoungMosesTV" },
       { team: "Cleveland Browns", record: "7-4", owner: "MotorsportkingF" },
       { team: "Los Angeles Chargers", record: "7-4", owner: "PSB Rhyno" },
-      { team: "New York Jets", record: "7-4", owner: "YoungMosesTV" },
       { team: "Buffalo Bills", record: "7-4", owner: "LordWill76358" },
       { team: "Denver Broncos", record: "6-4", owner: "vurmiciousknid" },
       { team: "Miami Dolphins", record: "6-4", owner: "Coolcam 1324" },
@@ -708,7 +707,7 @@ const FNSL_CONFIG = {
       { team: "Carolina Panthers", record: "5-5", owner: "CountrySwag77" },
       { team: "Philadelphia Eagles", record: "4-5-1", owner: "stu07172008" },
       { team: "Detroit Lions", record: "4-7", owner: "BryceLovesJesus" },
-      { team: "San Francisco 49ers", record: "3-8", owner: "Jay Sixz" },
+      { team: "San Francisco 49ers", record: "3-9", owner: "Jay Sixz" },
       { team: "Seattle Seahawks", record: "2-8", owner: "ShadowMonark10" },
       { team: "Washington Commanders", record: "2-9", owner: "" },
       { team: "Los Angeles Rams", record: "1-9", owner: "" }

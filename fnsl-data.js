@@ -379,7 +379,7 @@ const FNSL_CONFIG = {
   tickerItems: [
     { type: "note", text: "FNSL M27-S3 Week 12 — Watch live on FNSL.TV" },
     { type: "note", text: "AFC leader: Tennessee Titans (10-0)" },
-    { type: "note", text: "NFC leader: Minnesota Vikings (10-0)" },
+    { type: "note", text: "NFC leader: Minnesota Vikings (11-0)" },
     { type: "final", text: "WK11 Dolphins 17 @ Patriots 31" },
     { type: "final", text: "WK11 Jets 45 @ Bengals 16" },
     { type: "final", text: "WK11 Colts 24 @ Ravens 31" },
@@ -401,7 +401,6 @@ const FNSL_CONFIG = {
     { type: "upcoming", text: "WK12 Bengals @ Cowboys" },
     { type: "upcoming", text: "WK12 Bills @ Patriots" },
     { type: "upcoming", text: "WK12 Bears @ Eagles" },
-    { type: "upcoming", text: "WK12 Vikings @ Packers" },
     { type: "upcoming", text: "WK12 Dolphins @ Ravens" },
     { type: "upcoming", text: "WK12 Texans @ Raiders" },
     { type: "upcoming", text: "WK12 Colts @ Chargers" },
@@ -422,15 +421,15 @@ const FNSL_CONFIG = {
         { rank: 2, name: "Jalen Milroe", team: "SEA", stat: "2975 YDS · 29 TD" },
         { rank: 3, name: "Taylen Green", team: "CLE", stat: "2961 YDS · 23 TD" },
         { rank: 4, name: "Matthew Stafford", team: "LAR", stat: "2913 YDS · 24 TD" },
-        { rank: 5, name: "Jared Goff", team: "DET", stat: "2879 YDS · 22 TD" }
+        { rank: 5, name: "Jordan Love", team: "GB", stat: "2911 YDS · 25 TD" }
       ]
     },
     {
       title: "RUSHING YARDS",
       leaders: [
         { rank: 1, name: "Chris Johnson", team: "TEN", stat: "1851 YDS · 22 TD" },
-        { rank: 2, name: "Jeremiyah Love", team: "AZ", stat: "1398 YDS · 12 TD" },
-        { rank: 3, name: "Adrian Peterson", team: "MIN", stat: "1272 YDS · 16 TD" },
+        { rank: 2, name: "Adrian Peterson", team: "MIN", stat: "1445 YDS · 16 TD" },
+        { rank: 3, name: "Jeremiyah Love", team: "AZ", stat: "1398 YDS · 12 TD" },
         { rank: 4, name: "Trey Benson", team: "DEN", stat: "1046 YDS · 13 TD" },
         { rank: 5, name: "Kenneth Walker", team: "KC", stat: "1015 YDS · 9 TD" }
       ]
@@ -643,8 +642,8 @@ const FNSL_CONFIG = {
       name: "NFC North",
       conference: "NFC",
       teams: [
-        { rank: 1, team: "Minnesota Vikings", record: "10-0", owner: "HOT ROD MD 55" },
-        { rank: 2, team: "Green Bay Packers", record: "8-2", owner: "BK_SubjectZero" },
+        { rank: 1, team: "Minnesota Vikings", record: "11-0", owner: "HOT ROD MD 55" },
+        { rank: 2, team: "Green Bay Packers", record: "8-3", owner: "BK_SubjectZero" },
         { rank: 3, team: "Chicago Bears", record: "7-3", owner: "Chopworld_" },
         { rank: 4, team: "Detroit Lions", record: "4-7", owner: "BryceLovesJesus" },
       ]
@@ -695,8 +694,8 @@ const FNSL_CONFIG = {
       { team: "Indianapolis Colts", record: "0-10", owner: "" }
     ],
     nfc: [
-      { team: "Minnesota Vikings", record: "10-0", owner: "HOT ROD MD 55" },
-      { team: "Green Bay Packers", record: "8-2", owner: "BK_SubjectZero" },
+      { team: "Minnesota Vikings", record: "11-0", owner: "HOT ROD MD 55" },
+      { team: "Green Bay Packers", record: "8-3", owner: "BK_SubjectZero" },
       { team: "Chicago Bears", record: "7-3", owner: "Chopworld_" },
       { team: "Tampa Bay Buccaneers", record: "7-3", owner: "PSB Beans66" },
       { team: "Arizona Cardinals", record: "7-3", owner: "B dog 5123" },

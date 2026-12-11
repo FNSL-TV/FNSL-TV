@@ -386,7 +386,6 @@ const FNSL_CONFIG = {
     { type: "final", text: "WK11 Jaguars 3 @ Vikings 45" },
     { type: "final", text: "WK11 Lions 27 @ Bears 52" },
     { type: "final", text: "WK11 Broncos 30 @ Chiefs 3" },
-    { type: "final", text: "WK11 Commanders 17 @ Steelers 36" },
     { type: "final", text: "WK11 Cowboys 31 @ Giants 30" },
     { type: "final", text: "WK11 49ers 13 @ Saints 32" },
     { type: "final", text: "WK11 Packers 31 @ Seahawks 21" },
@@ -395,14 +394,14 @@ const FNSL_CONFIG = {
     { type: "final", text: "WK11 Rams 19 @ Buccaneers 22" },
     { type: "final", text: "WK11 Browns 31 @ Eagles 26" },
     { type: "final", text: "WK11 Panthers 13 @ Falcons 40" },
+    { type: "final", text: "WK11 Commanders 17 @ Steelers 36" },
     { type: "upcoming", text: "WK12 Broncos @ Jaguars" },
     { type: "upcoming", text: "WK12 Rams @ Falcons" },
     { type: "upcoming", text: "WK12 Bengals @ Cowboys" },
-    { type: "upcoming", text: "WK12 Bills @ Patriots" },
     { type: "upcoming", text: "WK12 Texans @ Raiders" },
+    { type: "upcoming", text: "WK12 Titans @ Lions" },
     { type: "upcoming", text: "WK12 Colts @ Chargers" },
     { type: "upcoming", text: "WK12 Chiefs @ Panthers" },
-    { type: "upcoming", text: "WK12 Titans @ Lions" },
     { type: "note", text: "Defending champ: Atlanta Falcons · BWO" }
   ],
 
@@ -447,7 +446,7 @@ const FNSL_CONFIG = {
         { rank: 2, name: "Harold Fannin Jr", team: "CLE", stat: "691 YDS · 3 TD" },
         { rank: 3, name: "Theo Johnson", team: "NYG", stat: "662 YDS · 3 TD" },
         { rank: 4, name: "Trey McBride", team: "AZ", stat: "604 YDS · 3 TD" },
-        { rank: 5, name: "Rashawn Williams", team: "NE", stat: "537 YDS · 5 TD" }
+        { rank: 5, name: "Rashawn Williams", team: "NE", stat: "574 YDS · 5 TD" }
       ]
     },
     {
@@ -483,9 +482,9 @@ const FNSL_CONFIG = {
     {
       title: "KICKING",
       leaders: [
-        { rank: 1, name: "Jake Elliott", team: "PHI", stat: "17/21 FG" },
-        { rank: 2, name: "Ben Tolbert", team: "DET", stat: "17/20 FG" },
-        { rank: 3, name: "Andres Borregales", team: "NE", stat: "17/17 FG" },
+        { rank: 1, name: "Andres Borregales", team: "NE", stat: "18/19 FG" },
+        { rank: 2, name: "Jake Elliott", team: "PHI", stat: "17/21 FG" },
+        { rank: 3, name: "Ben Tolbert", team: "DET", stat: "17/20 FG" },
         { rank: 4, name: "D.J. O'Brien", team: "TB", stat: "16/20 FG" },
         { rank: 5, name: "Ryan Fitzgerald", team: "CAR", stat: "16/18 FG" }
       ]
@@ -584,8 +583,8 @@ const FNSL_CONFIG = {
       conference: "AFC",
       teams: [
         { rank: 1, team: "New York Jets", record: "8-4", owner: "YoungMosesTV" },
-        { rank: 2, team: "Buffalo Bills", record: "7-4", owner: "LordWill76358" },
-        { rank: 3, team: "New England Patriots", record: "6-4", owner: "primetimefs2" },
+        { rank: 2, team: "New England Patriots", record: "7-4", owner: "primetimefs2" },
+        { rank: 3, team: "Buffalo Bills", record: "7-5", owner: "LordWill76358" },
         { rank: 4, team: "Miami Dolphins", record: "6-5", owner: "Coolcam 1324" },
       ]
     },
@@ -676,11 +675,11 @@ const FNSL_CONFIG = {
       { team: "Kansas City Chiefs", record: "8-3", owner: "TR904" },
       { team: "New York Jets", record: "8-4", owner: "YoungMosesTV" },
       { team: "Baltimore Ravens", record: "7-4", owner: "firemadman" },
-      { team: "Buffalo Bills", record: "7-4", owner: "LordWill76358" },
-      { team: "Cleveland Browns", record: "7-4", owner: "MotorsportkingF" },
+      { team: "New England Patriots", record: "7-4", owner: "primetimefs2" },
       { team: "Los Angeles Chargers", record: "7-4", owner: "PSB Rhyno" },
+      { team: "Cleveland Browns", record: "7-4", owner: "MotorsportkingF" },
+      { team: "Buffalo Bills", record: "7-5", owner: "LordWill76358" },
       { team: "Denver Broncos", record: "6-4", owner: "vurmiciousknid" },
-      { team: "New England Patriots", record: "6-4", owner: "primetimefs2" },
       { team: "Miami Dolphins", record: "6-5", owner: "Coolcam 1324" },
       { team: "Pittsburgh Steelers", record: "5-6", owner: "almoneydmg" },
       { team: "Houston Texans", record: "4-6", owner: "HighlyAnti" },

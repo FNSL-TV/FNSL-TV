@@ -397,7 +397,6 @@ const FNSL_CONFIG = {
     { type: "upcoming", text: "WK15 Eagles @ Ravens" },
     { type: "upcoming", text: "WK15 Rams @ Chiefs" },
     { type: "upcoming", text: "WK15 Steelers @ Giants" },
-    { type: "upcoming", text: "WK15 Patriots @ Seahawks" },
     { type: "upcoming", text: "WK15 Packers @ Vikings" },
     { type: "upcoming", text: "WK15 Titans @ Texans" },
     { type: "upcoming", text: "WK15 Lions @ Commanders" },
@@ -406,7 +405,6 @@ const FNSL_CONFIG = {
     { type: "upcoming", text: "WK15 Buccaneers @ Falcons" },
     { type: "upcoming", text: "WK15 Bengals @ Bills" },
     { type: "upcoming", text: "WK15 Jaguars @ Colts" },
-    { type: "upcoming", text: "WK15 Cowboys @ Browns" },
     { type: "note", text: "Defending champ: Atlanta Falcons · BWO" }
   ],
 
@@ -417,11 +415,11 @@ const FNSL_CONFIG = {
     {
       title: "PASSING YARDS",
       leaders: [
-        { rank: 1, name: "Caleb Williams", team: "CHI", stat: "3665 YDS · 36 TD" },
-        { rank: 2, name: "John Elway", team: "DEN", stat: "3649 YDS · 32 TD" },
-        { rank: 3, name: "Dak Prescott", team: "DAL", stat: "3646 YDS · 36 TD" },
-        { rank: 4, name: "Jalen Milroe", team: "SEA", stat: "3632 YDS · 35 TD" },
-        { rank: 5, name: "Jordan Love", team: "GB", stat: "3562 YDS · 31 TD" }
+        { rank: 1, name: "Dak Prescott", team: "DAL", stat: "3851 YDS · 37 TD" },
+        { rank: 2, name: "Taylen Green", team: "CLE", stat: "3835 YDS · 31 TD" },
+        { rank: 3, name: "Jalen Milroe", team: "SEA", stat: "3805 YDS · 36 TD" },
+        { rank: 4, name: "Drake Maye", team: "NE", stat: "3768 YDS · 35 TD" },
+        { rank: 5, name: "Caleb Williams", team: "CHI", stat: "3665 YDS · 36 TD" }
       ]
     },
     {
@@ -437,11 +435,11 @@ const FNSL_CONFIG = {
     {
       title: "RECEIVING YARDS",
       leaders: [
-        { rank: 1, name: "Rashee Rice", team: "LAR", stat: "1256 YDS · 11 TD" },
-        { rank: 2, name: "Percy Harvin", team: "SEA", stat: "1235 YDS · 11 TD" },
-        { rank: 3, name: "Jaxon Smith-Njigba", team: "SEA", stat: "1233 YDS · 9 TD" },
-        { rank: 4, name: "Randy Moss", team: "NE", stat: "1222 YDS · 13 TD" },
-        { rank: 5, name: "George Pickens", team: "DAL", stat: "1091 YDS · 12 TD" }
+        { rank: 1, name: "Randy Moss", team: "NE", stat: "1352 YDS · 14 TD" },
+        { rank: 2, name: "Percy Harvin", team: "SEA", stat: "1306 YDS · 12 TD" },
+        { rank: 3, name: "Jaxon Smith-Njigba", team: "SEA", stat: "1287 YDS · 9 TD" },
+        { rank: 4, name: "Rashee Rice", team: "LAR", stat: "1256 YDS · 11 TD" },
+        { rank: 5, name: "CeeDee Lamb", team: "DAL", stat: "1124 YDS · 13 TD" }
       ]
     },
     {
@@ -450,8 +448,8 @@ const FNSL_CONFIG = {
         { rank: 1, name: "Antonio Gates", team: "LAC", stat: "929 YDS · 11 TD" },
         { rank: 2, name: "Trey McBride", team: "AZ", stat: "881 YDS · 4 TD" },
         { rank: 3, name: "Theo Johnson", team: "NYG", stat: "774 YDS · 4 TD" },
-        { rank: 4, name: "Harold Fannin Jr", team: "CLE", stat: "739 YDS · 3 TD" },
-        { rank: 5, name: "Rashawn Williams", team: "NE", stat: "713 YDS · 6 TD" }
+        { rank: 4, name: "Harold Fannin Jr", team: "CLE", stat: "763 YDS · 3 TD" },
+        { rank: 5, name: "Rashawn Williams", team: "NE", stat: "739 YDS · 7 TD" }
       ]
     },
     {
@@ -488,8 +486,8 @@ const FNSL_CONFIG = {
       title: "KICKING",
       leaders: [
         { rank: 1, name: "Ryan Fitzgerald", team: "CAR", stat: "22/25 FG" },
-        { rank: 2, name: "Jake Bates", team: "MIN", stat: "21/23 FG" },
-        { rank: 3, name: "Andres Borregales", team: "NE", stat: "20/22 FG" },
+        { rank: 2, name: "Andres Borregales", team: "NE", stat: "21/23 FG" },
+        { rank: 3, name: "Jake Bates", team: "MIN", stat: "21/23 FG" },
         { rank: 4, name: "D.J. O'Brien", team: "TB", stat: "19/23 FG" },
         { rank: 5, name: "Harrison Butker", team: "KC", stat: "19/21 FG" }
       ]
@@ -588,7 +586,7 @@ const FNSL_CONFIG = {
       conference: "AFC",
       teams: [
         { rank: 1, team: "New York Jets", record: "10-4", owner: "YoungMosesTV" },
-        { rank: 2, team: "New England Patriots", record: "9-4", owner: "primetimefs2" },
+        { rank: 2, team: "New England Patriots", record: "10-4", owner: "primetimefs2" },
         { rank: 3, team: "Buffalo Bills", record: "7-6", owner: "LordWill76358" },
         { rank: 4, team: "Miami Dolphins", record: "6-8", owner: "Coolcam 1324" },
       ]
@@ -599,7 +597,7 @@ const FNSL_CONFIG = {
       conference: "AFC",
       teams: [
         { rank: 1, team: "Baltimore Ravens", record: "9-4", owner: "firemadman" },
-        { rank: 2, team: "Cleveland Browns", record: "8-5", owner: "MotorsportkingF" },
+        { rank: 2, team: "Cleveland Browns", record: "8-6", owner: "MotorsportkingF" },
         { rank: 3, team: "Pittsburgh Steelers", record: "6-7", owner: "almoneydmg" },
         { rank: 4, team: "Cincinnati Bengals", record: "3-10", owner: "CoconutHawk" },
       ]
@@ -631,7 +629,7 @@ const FNSL_CONFIG = {
       name: "NFC East",
       conference: "NFC",
       teams: [
-        { rank: 1, team: "Dallas Cowboys", record: "8-5", owner: "columbuskid614" },
+        { rank: 1, team: "Dallas Cowboys", record: "9-5", owner: "columbuskid614" },
         { rank: 2, team: "New York Giants", record: "6-6-1", owner: "Mr smokie11" },
         { rank: 3, team: "Philadelphia Eagles", record: "5-7-1", owner: "stu07172008" },
         { rank: 4, team: "Washington Commanders", record: "2-11", owner: "" },
@@ -665,7 +663,7 @@ const FNSL_CONFIG = {
       conference: "NFC",
       teams: [
         { rank: 1, team: "Arizona Cardinals", record: "10-4", owner: "B dog 5123" },
-        { rank: 2, team: "Seattle Seahawks", record: "5-8", owner: "ShadowMonark10" },
+        { rank: 2, team: "Seattle Seahawks", record: "5-9", owner: "ShadowMonark10" },
         { rank: 3, team: "San Francisco 49ers", record: "3-10", owner: "Jay Sixz" },
         { rank: 4, team: "Los Angeles Rams", record: "1-12", owner: "" },
       ]
@@ -678,11 +676,11 @@ const FNSL_CONFIG = {
     afc: [
       { team: "Tennessee Titans", record: "13-0", owner: "TheCoachoCinco" },
       { team: "New York Jets", record: "10-4", owner: "YoungMosesTV" },
-      { team: "New England Patriots", record: "9-4", owner: "primetimefs2" },
-      { team: "Baltimore Ravens", record: "9-4", owner: "firemadman" },
+      { team: "New England Patriots", record: "10-4", owner: "primetimefs2" },
       { team: "Kansas City Chiefs", record: "9-4", owner: "TR904" },
+      { team: "Baltimore Ravens", record: "9-4", owner: "firemadman" },
       { team: "Los Angeles Chargers", record: "9-5", owner: "PSB Rhyno" },
-      { team: "Cleveland Browns", record: "8-5", owner: "MotorsportkingF" },
+      { team: "Cleveland Browns", record: "8-6", owner: "MotorsportkingF" },
       { team: "Denver Broncos", record: "8-6", owner: "vurmiciousknid" },
       { team: "Buffalo Bills", record: "7-6", owner: "LordWill76358" },
       { team: "Pittsburgh Steelers", record: "6-7", owner: "almoneydmg" },
@@ -697,16 +695,16 @@ const FNSL_CONFIG = {
       { team: "Minnesota Vikings", record: "12-1", owner: "HOT ROD MD 55" },
       { team: "Green Bay Packers", record: "10-3", owner: "BK_SubjectZero" },
       { team: "Arizona Cardinals", record: "10-4", owner: "B dog 5123" },
+      { team: "Dallas Cowboys", record: "9-5", owner: "columbuskid614" },
       { team: "Atlanta Falcons", record: "8-5", owner: "IamBwo4life" },
-      { team: "Dallas Cowboys", record: "8-5", owner: "columbuskid614" },
       { team: "Chicago Bears", record: "8-6", owner: "Chopworld_" },
       { team: "Tampa Bay Buccaneers", record: "7-6", owner: "PSB Beans66" },
       { team: "Carolina Panthers", record: "7-6", owner: "CountrySwag77" },
       { team: "New York Giants", record: "6-6-1", owner: "Mr smokie11" },
       { team: "New Orleans Saints", record: "6-7", owner: "amazingcar678" },
       { team: "Philadelphia Eagles", record: "5-7-1", owner: "stu07172008" },
-      { team: "Seattle Seahawks", record: "5-8", owner: "ShadowMonark10" },
       { team: "Detroit Lions", record: "5-8", owner: "BryceLovesJesus" },
+      { team: "Seattle Seahawks", record: "5-9", owner: "ShadowMonark10" },
       { team: "San Francisco 49ers", record: "3-10", owner: "Jay Sixz" },
       { team: "Washington Commanders", record: "2-11", owner: "" },
       { team: "Los Angeles Rams", record: "1-12", owner: "" }

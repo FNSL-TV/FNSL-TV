@@ -380,11 +380,22 @@ const FNSL_CONFIG = {
     { type: "note", text: "FNSL M27-S3 Week 17 — Watch live on FNSL.TV" },
     { type: "note", text: "AFC leader: Tennessee Titans (14-1)" },
     { type: "note", text: "NFC leader: Minnesota Vikings (13-2)" },
+    { type: "final", text: "WK16 Colts 17 @ Vikings 19" },
+    { type: "final", text: "WK16 Giants 28 @ Ravens 33" },
+    { type: "final", text: "WK16 Lions 10 @ Packers 17" },
     { type: "final", text: "WK16 Seahawks 7 @ Broncos 21" },
+    { type: "final", text: "WK16 Cardinals 62 @ 49ers 20" },
+    { type: "final", text: "WK16 Chiefs 24 @ Texans 18" },
     { type: "final", text: "WK16 Browns 43 @ Jets 46" },
     { type: "final", text: "WK16 Chargers 20 @ Bills 0" },
     { type: "final", text: "WK16 Patriots 35 @ Titans 31" },
+    { type: "final", text: "WK16 Cowboys 20 @ Falcons 23" },
+    { type: "final", text: "WK16 Raiders 31 @ Jaguars 7" },
+    { type: "final", text: "WK16 Commanders 12 @ Bears 28" },
+    { type: "final", text: "WK16 Steelers 13 @ Eagles 23" },
+    { type: "final", text: "WK16 Dolphins 6 @ Rams 27" },
     { type: "final", text: "WK16 Panthers 41 @ Bengals 22" },
+    { type: "final", text: "WK16 Saints 28 @ Buccaneers 13" },
     { type: "upcoming", text: "WK17 Packers @ Bears" },
     { type: "upcoming", text: "WK17 Colts @ Chiefs" },
     { type: "upcoming", text: "WK17 Jets @ Jaguars" },
@@ -412,18 +423,18 @@ const FNSL_CONFIG = {
       title: "PASSING YARDS",
       leaders: [
         { rank: 1, name: "Taylen Green", team: "CLE", stat: "4164 YDS · 35 TD" },
-        { rank: 2, name: "Drake Maye", team: "NE", stat: "4128 YDS · 38 TD" },
-        { rank: 3, name: "Jalen Milroe", team: "SEA", stat: "4009 YDS · 37 TD" },
-        { rank: 4, name: "Matthew Stafford", team: "LAR", stat: "3916 YDS · 28 TD" },
-        { rank: 5, name: "Jordan Love", team: "GB", stat: "3892 YDS · 34 TD" }
+        { rank: 2, name: "Dak Prescott", team: "DAL", stat: "4141 YDS · 38 TD" },
+        { rank: 3, name: "Drake Maye", team: "NE", stat: "4128 YDS · 38 TD" },
+        { rank: 4, name: "Patrick Mahomes", team: "KC", stat: "4124 YDS · 28 TD" },
+        { rank: 5, name: "Matthew Stafford", team: "LAR", stat: "4087 YDS · 31 TD" }
       ]
     },
     {
       title: "RUSHING YARDS",
       leaders: [
         { rank: 1, name: "Chris Johnson", team: "TEN", stat: "2333 YDS · 28 TD" },
-        { rank: 2, name: "Jeremiyah Love", team: "AZ", stat: "1846 YDS · 20 TD" },
-        { rank: 3, name: "Adrian Peterson", team: "MIN", stat: "1749 YDS · 19 TD" },
+        { rank: 2, name: "Jeremiyah Love", team: "AZ", stat: "1933 YDS · 23 TD" },
+        { rank: 3, name: "Adrian Peterson", team: "MIN", stat: "1766 YDS · 19 TD" },
         { rank: 4, name: "Mike Washington Jr.", team: "CAR", stat: "1369 YDS · 16 TD" },
         { rank: 5, name: "Trey Benson", team: "DEN", stat: "1366 YDS · 18 TD" }
       ]
@@ -432,28 +443,28 @@ const FNSL_CONFIG = {
       title: "RECEIVING YARDS",
       leaders: [
         { rank: 1, name: "Randy Moss", team: "NE", stat: "1419 YDS · 15 TD" },
-        { rank: 2, name: "Percy Harvin", team: "SEA", stat: "1376 YDS · 13 TD" },
-        { rank: 3, name: "Rashee Rice", team: "LAR", stat: "1345 YDS · 11 TD" },
+        { rank: 2, name: "Rashee Rice", team: "LAR", stat: "1407 YDS · 12 TD" },
+        { rank: 3, name: "Percy Harvin", team: "SEA", stat: "1376 YDS · 13 TD" },
         { rank: 4, name: "Jaxon Smith-Njigba", team: "SEA", stat: "1320 YDS · 9 TD" },
-        { rank: 5, name: "Justin Jefferson", team: "CIN", stat: "1240 YDS · 9 TD" }
+        { rank: 5, name: "Jayden Reed", team: "GB", stat: "1283 YDS · 11 TD" }
       ]
     },
     {
       title: "TE RECEIVING",
       leaders: [
         { rank: 1, name: "Antonio Gates", team: "LAC", stat: "1007 YDS · 11 TD" },
-        { rank: 2, name: "Trey McBride", team: "AZ", stat: "881 YDS · 4 TD" },
+        { rank: 2, name: "Trey McBride", team: "AZ", stat: "967 YDS · 5 TD" },
         { rank: 3, name: "Rashawn Williams", team: "NE", stat: "833 YDS · 8 TD" },
         { rank: 4, name: "Colston Loveland", team: "DEN", stat: "803 YDS · 3 TD" },
-        { rank: 5, name: "Darren Waller", team: "CAR", stat: "793 YDS · 5 TD" }
+        { rank: 5, name: "Theo Johnson", team: "NYG", stat: "794 YDS · 6 TD" }
       ]
     },
     {
       title: "SACKS",
       leaders: [
         { rank: 1, name: "Jared Verse", team: "CLE", stat: "16 SACKS" },
-        { rank: 2, name: "Maxx Crosby", team: "LV", stat: "14.5 SACKS" },
-        { rank: 3, name: "Micah Parsons", team: "GB", stat: "14.5 SACKS" },
+        { rank: 2, name: "Maxx Crosby", team: "LV", stat: "16 SACKS" },
+        { rank: 3, name: "Micah Parsons", team: "GB", stat: "16 SACKS" },
         { rank: 4, name: "Byron Young", team: "LAR", stat: "14 SACKS" },
         { rank: 5, name: "Jeffery Simmons", team: "TEN", stat: "14 SACKS" }
       ]
@@ -471,21 +482,21 @@ const FNSL_CONFIG = {
     {
       title: "TACKLES",
       leaders: [
-        { rank: 1, name: "Foyesade Oluokun", team: "JAX", stat: "91 TKL" },
-        { rank: 2, name: "Jordyn Brooks", team: "MIA", stat: "86 TKL" },
-        { rank: 3, name: "Leo Chenal", team: "WAS", stat: "85 TKL" },
-        { rank: 4, name: "Deon Green", team: "WAS", stat: "84 TKL" },
-        { rank: 5, name: "Sonny Styles", team: "WAS", stat: "83 TKL" }
+        { rank: 1, name: "Foyesade Oluokun", team: "JAX", stat: "97 TKL" },
+        { rank: 2, name: "Jordyn Brooks", team: "MIA", stat: "95 TKL" },
+        { rank: 3, name: "Josiah Trotter", team: "TB", stat: "90 TKL" },
+        { rank: 4, name: "Nate Landman", team: "LAR", stat: "90 TKL" },
+        { rank: 5, name: "Deon Green", team: "WAS", stat: "88 TKL" }
       ]
     },
     {
       title: "KICKING",
       leaders: [
         { rank: 1, name: "Ryan Fitzgerald", team: "CAR", stat: "28/31 FG" },
-        { rank: 2, name: "Harrison Butker", team: "KC", stat: "22/24 FG" },
-        { rank: 3, name: "Jake Bates", team: "MIN", stat: "22/24 FG" },
-        { rank: 4, name: "Jake Elliott", team: "PHI", stat: "21/25 FG" },
-        { rank: 5, name: "Andres Borregales", team: "NE", stat: "21/23 FG" }
+        { rank: 2, name: "Jake Bates", team: "MIN", stat: "26/28 FG" },
+        { rank: 3, name: "Jake Elliott", team: "PHI", stat: "24/28 FG" },
+        { rank: 4, name: "Harrison Butker", team: "KC", stat: "23/25 FG" },
+        { rank: 5, name: "Miguel Cardona", team: "ATL", stat: "22/27 FG" }
       ]
     }
   ],
